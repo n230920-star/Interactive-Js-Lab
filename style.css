@@ -1,0 +1,12 @@
+body { margin: 0; font-family: Arial, sans-serif; background: #fff3e0; color: #222; }
+header { position: relative; background: #111b2e; color: white; text-align: center; padding: 30px 20px; }
+#particles { position: absolute; top: 0; left: 0; width: 100%; height: 100%; }
+header h1, header p { position: relative; pointer-events: none; }
+#typing { font-size: 1.3rem; min-height: 1.5em; }
+main { max-width: 700px; margin: auto; padding: 16px; }
+#menu { display: flex; flex-wrap: wrap; gap: 12px; }
+.card { background: white; border: 1px solid #ccc; border-radius: 8px; padding: 12px; width: 150px; text-align: center; }
+button { background: #1e6b45; color: white; border: none; border-radius: 5px; padding: 8px 14px; cursor: pointer; }
+table { width: 100%; background: white; border-collapse: collapse; }
+th, td { border: 1px solid #ccc; padding: 8px; text-align: left; }
+#total, #message { font-weight: bold; }

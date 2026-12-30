@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <link rel="stylesheet" href="https://unpkg.com/aos@2.3.4/dist/aos.css">
+<script src="https://unpkg.com/aos@2.3.4/dist/aos.js"></script>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Campus Canteen</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header>
+    <div id="particles"></div>
+    <h1>Campus Canteen</h1>
+    <p id="typing"></p>
+  </header>
+
+  <main>
+    <h2 data-aos="fade-right">Menu</h2>
+<div id="menu" data-aos="zoom-out"></div>
+<h2 data-aos="fade-left">Your order</h2>
+  
+    <div id="menu"></div>
+    <table>
+      <thead>
+        <tr><th>Item</th><th>Quantity</th><th>Amount</th><th></th></tr>
+      </thead>
+      <tbody id="cart"></tbody>
+    </table>
+    <p id="total"></p>
+    <button onclick="placeOrder()">Place order</button>
+    <p id="message"></p>
+  </main>
+  <script src="https://unpkg.com/aos@2.3.4/dist/aos.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/particles.js@2.0.0/particles.min.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/vanilla-tilt/1.8.1/vanilla-tilt.min.js"></script>
+  <script src="https://unpkg.com/typewriter-effect@2.21.0/dist/core.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>
